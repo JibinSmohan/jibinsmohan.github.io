@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jibin S Mohan - Personal Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0e1f3d, #153b6b, #1d6fa3);
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        /* NAME ANIMATION */
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+            opacity: 0;
+            transform: translateX(-60px);
+            animation: slideRight 1.5s ease-out forwards;
+        }
+
+        @keyframes slideRight {
+            0% {
+                opacity: 0;
+                transform: translateX(-60px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            border-left: 5px solid #00d4ff;
+            padding-left: 12px;
+        }
+
+        .bio, .about, .contact {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(6px);
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            margin: 8px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0 40px;
+            opacity: 0.7;
+        }
+
+        a {
+            color: #00d4ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            color: #000;
+            background: #00d4ff;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #11e6ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>JIBIN S MOHAN</h1>
+        <p>Creative Thinker | Tech Enthusiast | Professional Innovator</p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <!-- BIO -->
+        <div class="bio">
+            <h2 class="section-title">Biography</h2>
+            <p>
+                Jibin S Mohan is a passionate and dedicated professional driven by creativity,
+                innovation, and continuous self-improvement. With a strong commitment to excellence,
+                Jibin blends technical knowledge with a visionary mindset to bring ideas to life.
+                His work reflects discipline, curiosity, and a desire to explore new possibilities.
+            </p>
+            <p>
+                Known for reliability and a strong work ethic, Jibin consistently strives to push boundaries and
+                deliver meaningful results. His journey is shaped by learning, growth, and a deep motivation to make 
+                a positive impact in the world through purposeful and innovative work.
+            </p>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="about">
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I focus on combining creativity and technology to build impactful solutions.
+                My strengths include problem-solving, adaptability, communication, and a passion
+                for learning new tools and ideas. I believe in continuous improvement and always
+                aim to deliver the best quality in every project.
+            </p>
+            <a class="btn" href="mailto:mohanjibins40@gmail.com">Contact Me</a>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="contact">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-info">
+                <p><strong>📞 Phone:</strong> 9747317908</p>
+                <p><strong>📧 Email:</strong> <a href="mailto:mohanjibins40@gmail.com">mohanjibins40@gmail.com</a></p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 JIBIN S MOHAN. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
